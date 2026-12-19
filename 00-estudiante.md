@@ -1,6 +1,6 @@
 # Datos del estudiante
 
-- **Apellido y nombre:**
-- **Tecnicatura:** (Higiene y Seguridad / Comercio Exterior / Marketing Digital / Seguros / Administración de Empresas)
-- **Cohorte / turno:**
-- **Fecha:**
+- **Apellido y nombre: Lautaro Soza**
+- **Tecnicatura: Marketing Digital**
+- **Cohorte / turno: Intensivo**
+- **Fecha: 19/12/2026**
